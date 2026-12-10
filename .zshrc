@@ -245,10 +245,6 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(anaconda time virtualenv background_jobs bat
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias open='xdg-open'
-alias ssh-office='ssh -X anshul@ks09.icbm.uni-oldenburg.de'
-alias ssh-cluster='ssh -X bute2005@carl.hpc.uni-oldenburg.de'
-alias ssh-NAIL-Macpro='ssh admin@152.1.52.55'
-alias ssh-NAIL-lamda='ssh anshu957@152.1.52.50'
 
 fortune | cowsay | lolcat 
 # Install Ruby Gems to ~/gems
