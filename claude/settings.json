@@ -1,0 +1,49 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "permissions": {
+    "allow": [
+      "mcp__pencil"
+    ]
+  },
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
+  "enabledPlugins": {
+    "figma@claude-plugins-official": false,
+    "frontend-design@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
+    "i-have-adhd-science@i-have-adhd-science": true,
+    "cc-plugin-you-should-know@builtin": true,
+    "iris@iris": true
+  },
+  "extraKnownMarketplaces": {
+    "i-have-adhd-science": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/anshu957/CC_experiments/i-have-adhd-science"
+      }
+    },
+    "iris": {
+      "source": {
+        "source": "github",
+        "repo": "JLSteenwyk/iris"
+      }
+    }
+  },
+  "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
+  "tui": "fullscreen",
+  "voice": {
+    "enabled": false,
+    "mode": "hold"
+  },
+  "skipWorkflowUsageWarning": true,
+  "editorMode": "vim",
+  "switchModelsOnFlag": false,
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": false
+}
